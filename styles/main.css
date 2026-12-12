@@ -25,3 +25,25 @@ h2 {
 h3 {
     font-size: 105%;
 }
+
+/* Format the header section */
+header {
+
+    /* Town Hall name */
+    h2 {
+        font-size: 170%;
+        text-indent: 30px;
+    }
+
+    /* Anniversary message */
+    h3 {
+        font-size: 130%;
+        font-style: italic;
+        text-indent: 30px;
+    }
+
+    /* Position the logo on the left */
+    img {
+        float: left;
+    }
+}
