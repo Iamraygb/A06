@@ -47,3 +47,20 @@ header {
         float: left;
     }
 }
+
+/* Keep the main content below the logo */
+main {
+    clear: left;
+}
+
+/* Center the copyright information */
+footer {
+    p {
+        text-align: center;
+    }
+}   
+
+/* Make the anniversary number larger */
+.large {
+    font-size: 125%;
+}
